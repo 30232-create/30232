@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>กิจกรรมและเกียรติบัตร | Portfolio อัครพล ราชาธรรมมา</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { brand: '#1d4ed8', brandDark: '#1e3a8a', accent: '#dc2626', ink: '#0a0a0a' }, fontFamily: { sans: ['Sarabun', 'sans-serif'] } } } }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-slate-50 text-ink">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 z-40 bg-ink text-white shadow-lg border-b-4 border-accent">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="font-extrabold text-lg tracking-wide">อัครพล <span class="text-accent">Portfolio</span></a>
+      <button id="menuBtn" class="md:hidden p-2" aria-label="เมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav id="menu" class="hidden md:flex gap-1 text-sm font-medium">
+        <a href="index.html" class="px-4 py-2 rounded-full hover:bg-white/10">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-2 rounded-full hover:bg-white/10">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-4 py-2 rounded-full hover:bg-white/10">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-2 rounded-full bg-brand text-white">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="px-4 py-2 rounded-full hover:bg-white/10">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="bg-gradient-to-r from-ink to-brandDark text-white py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <h1 class="text-4xl font-extrabold">กิจกรรมและเกียรติบัตร <span class="text-accent">Activities</span></h1>
+      <p class="text-blue-100 mt-2">ภาพบรรยากาศการเข้าร่วมกิจกรรมและรางวัลที่ได้รับ</p>
+    </div>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 py-14 space-y-16">
+
+    <!-- Gallery -->
+    <section>
+      <h2 class="text-2xl font-extrabold mb-6"><span class="border-b-4 border-accent pb-1">แกลเลอรีกิจกรรม</span></h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 1: images/activity-1.jpg -->
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="ค่ายวิชาการ" class="lightbox-img w-full aspect-video object-cover group-hover:scale-105 transition duration-300">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent text-white text-sm p-3">ค่ายวิชาการ</figcaption>
+        </figure>
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 2: images/activity-2.jpg -->
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80" alt="ทำงานเป็นทีม" class="lightbox-img w-full aspect-video object-cover group-hover:scale-105 transition duration-300">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent text-white text-sm p-3">กิจกรรมกลุ่ม</figcaption>
+        </figure>
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 3: images/activity-3.jpg -->
+          <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1200&q=80" alt="จิตอาสา" class="lightbox-img w-full aspect-video object-cover group-hover:scale-105 transition duration-300">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent text-white text-sm p-3">จิตอาสา</figcaption>
+        </figure>
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 4: images/activity-4.jpg -->
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80" alt="อบรมเชิงปฏิบัติการ" class="lightbox-img w-full aspect-video object-cover group-hover:scale-105 transition duration-300">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent text-white text-sm p-3">อบรมเชิงปฏิบัติการ</figcaption>
+        </figure>
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 5: images/activity-5.jpg -->
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80" alt="ระดมความคิด" class="lightbox-img w-full aspect-video object-cover group-hover:scale-105 transition duration-300">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent text-white text-sm p-3">ระดมความคิดโครงงาน</figcaption>
+        </figure>
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรมที่ 6: images/activity-6.jpg -->
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1200&q=80" alt="กิจกรรมโรงเรียน" class="lightbox-img w-full aspect-video object-cover group-hover:scale-105 transition duration-300">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent text-white text-sm p-3">กิจกรรมโรงเรียน</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section>
+      <h2 class="text-2xl font-extrabold mb-6"><span class="border-b-4 border-brand pb-1">เกียรติบัตร</span></h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+        <figure class="bg-white rounded-2xl shadow-md p-3 hover:-translate-y-1 hover:shadow-xl transition cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 1: images/cert-1.jpg -->
+          <img src="https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&w=1200&q=80" alt="เกียรติบัตร 1" class="lightbox-img w-full aspect-square object-cover rounded-lg">
+          <figcaption class="text-sm font-semibold mt-2 text-center">ชนะเลิศโครงงานวิทยาศาสตร์</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl shadow-md p-3 hover:-translate-y-1 hover:shadow-xl transition cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 2: images/cert-2.jpg -->
+          <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&fit=crop&w=1200&q=80" alt="เกียรติบัตร 2" class="lightbox-img w-full aspect-square object-cover rounded-lg">
+          <figcaption class="text-sm font-semibold mt-2 text-center">เข้าร่วมค่ายผู้นำเยาวชน</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl shadow-md p-3 hover:-translate-y-1 hover:shadow-xl transition cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 3: images/cert-3.jpg -->
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80" alt="เกียรติบัตร 3" class="lightbox-img w-full aspect-square object-cover rounded-lg">
+          <figcaption class="text-sm font-semibold mt-2 text-center">จิตอาสาพัฒนาชุมชน</figcaption>
+        </figure>
+        <figure class="bg-white rounded-2xl shadow-md p-3 hover:-translate-y-1 hover:shadow-xl transition cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 4: images/cert-4.jpg -->
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80" alt="เกียรติบัตร 4" class="lightbox-img w-full aspect-square object-cover rounded-lg">
+          <figcaption class="text-sm font-semibold mt-2 text-center">ผ่านการอบรมการเขียนโปรแกรม</figcaption>
+        </figure>
+      </div>
+      <p class="text-xs text-slate-500 mt-3">คลิกที่รูปเพื่อขยายดู</p>
+    </section>
+  </main>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4 cursor-zoom-out">
+    <button id="lbClose" class="absolute top-4 right-4 bg-accent text-white w-10 h-10 rounded-full text-lg" aria-label="ปิด">✕</button>
+    <button id="lbPrev" class="absolute left-3 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-10 h-10 rounded-full" aria-label="ก่อนหน้า">‹</button>
+    <button id="lbNext" class="absolute right-3 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-10 h-10 rounded-full" aria-label="ถัดไป">›</button>
+    <img id="lbImg" src="" alt="" class="max-h-[90vh] max-w-full object-contain rounded-lg shadow-2xl">
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-ink text-slate-300 border-t-4 border-brand mt-10">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+      <div>
+        <p class="font-bold text-white">อัครพล ราชาธรรมมา</p>
+        <p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      </div>
+      <div class="flex gap-4">
+        <a href="index.html" class="hover:text-white">หน้าแรก</a>
+        <a href="about.html" class="hover:text-white">ประวัติ</a>
+        <a href="projects.html" class="hover:text-white">ผลงาน</a>
+        <a href="activities.html" class="hover:text-white">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-white">ติดต่อ</a>
+      </div>
+      <p>© 2026 Student Portfolio</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      const m = document.getElementById('menu');
+      m.classList.toggle('hidden');
+      m.classList.toggle('flex');
+      m.classList.toggle('flex-col');
+      m.classList.toggle('absolute');
+      m.classList.toggle('right-4');
+      m.classList.toggle('top-14');
+      m.classList.toggle('bg-ink');
+      m.classList.toggle('p-3');
+      m.classList.toggle('rounded-xl');
+    });
+
+    // รูปสำรองกรณีรูปโหลดไม่ขึ้น
+    const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#dc2626"/></linearGradient></defs><rect width="800" height="450" fill="url(#g)"/><text x="400" y="235" font-size="28" fill="white" text-anchor="middle" font-family="sans-serif">Image</text></svg>');
+    document.querySelectorAll('img').forEach(img => {
+      const fix = () => { img.onerror = null; img.src = FALLBACK; };
+      img.addEventListener('error', fix);
+      if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) fix();
+    });
+
+    // ---- Lightbox ----
+    const imgs = Array.from(document.querySelectorAll('.lightbox-img'));
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    let idx = 0;
+    const show = i => {
+      idx = (i + imgs.length) % imgs.length;
+      lbImg.src = imgs[idx].src;
+      lbImg.alt = imgs[idx].alt;
+    };
+    const open = i => { show(i); lb.classList.remove('hidden'); lb.classList.add('flex'); document.body.style.overflow = 'hidden'; };
+    const close = () => { lb.classList.add('hidden'); lb.classList.remove('flex'); document.body.style.overflow = ''; };
+    imgs.forEach((im, i) => im.addEventListener('click', () => open(i)));
+    document.getElementById('lbClose').addEventListener('click', close);
+    document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); show(idx - 1); });
+    document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); show(idx + 1); });
+    lb.addEventListener('click', e => { if (e.target === lb) close(); });
+    document.addEventListener('keydown', e => {
+      if (lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') show(idx - 1);
+      if (e.key === 'ArrowRight') show(idx + 1);
+    });
+  </script>
+</body>
+</html>

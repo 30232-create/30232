@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | Portfolio อัครพล ราชาธรรมมา</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { brand: '#1d4ed8', brandDark: '#1e3a8a', accent: '#dc2626', ink: '#0a0a0a' }, fontFamily: { sans: ['Sarabun', 'sans-serif'] } } } }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-slate-50 text-ink">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 z-40 bg-ink text-white shadow-lg border-b-4 border-accent">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="font-extrabold text-lg tracking-wide">อัครพล <span class="text-accent">Portfolio</span></a>
+      <button id="menuBtn" class="md:hidden p-2" aria-label="เมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav id="menu" class="hidden md:flex gap-1 text-sm font-medium">
+        <a href="index.html" class="px-4 py-2 rounded-full hover:bg-white/10">หน้าแรก</a>
+        <a href="about.html" class="px-4 py-2 rounded-full hover:bg-white/10">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-4 py-2 rounded-full hover:bg-white/10">ผลงาน</a>
+        <a href="activities.html" class="px-4 py-2 rounded-full hover:bg-white/10">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="px-4 py-2 rounded-full bg-brand text-white">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="bg-gradient-to-r from-ink to-brandDark text-white py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <h1 class="text-4xl font-extrabold">ติดต่อ <span class="text-accent">Contact</span></h1>
+      <p class="text-blue-100 mt-2">ยินดีรับฟังทุกข้อความครับ</p>
+    </div>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-10">
+
+    <!-- ช่องทางติดต่อ -->
+    <section class="space-y-6">
+      <h2 class="text-2xl font-extrabold"><span class="border-b-4 border-accent pb-1">ช่องทางการติดต่อ</span></h2>
+      <ul class="space-y-4">
+        <li class="flex items-center gap-4 bg-white rounded-xl shadow p-4"><span class="text-2xl">📧</span><div><p class="text-xs text-slate-500">อีเมล</p><p class="font-bold">akkarapon@example.com</p></div></li>
+        <li class="flex items-center gap-4 bg-white rounded-xl shadow p-4"><span class="text-2xl">📞</span><div><p class="text-xs text-slate-500">เบอร์โทรศัพท์</p><p class="font-bold">08x-xxx-xxxx</p></div></li>
+        <li class="flex items-center gap-4 bg-white rounded-xl shadow p-4"><span class="text-2xl">💬</span><div><p class="text-xs text-slate-500">Line ID</p><p class="font-bold">@akkarapon</p></div></li>
+        <li class="flex items-center gap-4 bg-white rounded-xl shadow p-4"><span class="text-2xl">📷</span><div><p class="text-xs text-slate-500">Instagram</p><p class="font-bold">@akkarapon.r</p></div></li>
+      </ul>
+
+      <div class="bg-white rounded-2xl shadow p-5 flex items-center gap-5 border-l-8 border-brand">
+        <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qrcode.png -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~akkarapon" alt="QR Code" class="w-32 h-32 object-cover rounded-lg border">
+        <div>
+          <p class="font-bold">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+          <p class="text-sm text-slate-500">QR Code ตัวอย่าง (ใช้บริการสร้าง QR ออนไลน์ เพราะ Unsplash ไม่มีรูป QR จริง)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ฟอร์ม -->
+    <section>
+      <h2 class="text-2xl font-extrabold mb-6"><span class="border-b-4 border-brand pb-1">ส่งข้อความถึงผม</span></h2>
+      <form id="contactForm" class="bg-white rounded-2xl shadow-md p-6 space-y-4">
+        <div>
+          <label for="name" class="block text-sm font-semibold mb-1">ชื่อ</label>
+          <input id="name" type="text" required class="w-full border border-slate-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-brand">
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-semibold mb-1">อีเมล</label>
+          <input id="email" type="email" required class="w-full border border-slate-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-brand">
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-semibold mb-1">ข้อความ</label>
+          <textarea id="message" rows="5" required class="w-full border border-slate-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-brand"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-accent hover:bg-red-700 text-white font-bold py-3 rounded-lg transition">ส่งข้อความ</button>
+        <p id="formMsg" class="hidden text-center text-sm font-semibold text-brand"></p>
+      </form>
+      <p class="text-xs text-slate-500 mt-2">* ฟอร์มนี้เป็นตัวอย่างฝั่งหน้าเว็บ หากต้องการให้ส่งอีเมลจริง ให้เชื่อมกับบริการเช่น Formspree หรือ EmailJS</p>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-ink text-slate-300 border-t-4 border-brand mt-10">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+      <div>
+        <p class="font-bold text-white">อัครพล ราชาธรรมมา</p>
+        <p>โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      </div>
+      <div class="flex gap-4">
+        <a href="index.html" class="hover:text-white">หน้าแรก</a>
+        <a href="about.html" class="hover:text-white">ประวัติ</a>
+        <a href="projects.html" class="hover:text-white">ผลงาน</a>
+        <a href="activities.html" class="hover:text-white">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-white">ติดต่อ</a>
+      </div>
+      <p>© 2026 Student Portfolio</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      const m = document.getElementById('menu');
+      m.classList.toggle('hidden');
+      m.classList.toggle('flex');
+      m.classList.toggle('flex-col');
+      m.classList.toggle('absolute');
+      m.classList.toggle('right-4');
+      m.classList.toggle('top-14');
+      m.classList.toggle('bg-ink');
+      m.classList.toggle('p-3');
+      m.classList.toggle('rounded-xl');
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const msg = document.getElementById('formMsg');
+      msg.textContent = 'ขอบคุณครับ ได้รับข้อความของคุณแล้ว (ตัวอย่าง)';
+      msg.classList.remove('hidden');
+      e.target.reset();
+    });
+
+    // รูปสำรองกรณีรูปโหลดไม่ขึ้น
+    const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#dc2626"/></linearGradient></defs><rect width="800" height="450" fill="url(#g)"/><text x="400" y="235" font-size="28" fill="white" text-anchor="middle" font-family="sans-serif">Image</text></svg>');
+    document.querySelectorAll('img').forEach(img => {
+      const fix = () => { img.onerror = null; img.src = FALLBACK; };
+      img.addEventListener('error', fix);
+      if (img.complete && img.naturalWidth === 0) fix();
+    });
+  </script>
+</body>
+</html>
